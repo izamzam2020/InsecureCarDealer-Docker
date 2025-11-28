@@ -45,10 +45,16 @@ The following weaknesses are implemented intentionally for learning purposes. Ea
 ---
 # Project Setup
 
-Start the application by running `docker compose up -d` and stop it with `docker compose down`. Once the containers are running, open your browser and navigate to [http://localhost:8080/](http://localhost:8080/).
+Clone the repo to your local system: ```https://github.com/izamzam2020/InsecureCarDealer-Docker.git```
 
-The database and required tables are automatically created when the containers start. To populate the database with sample data, visit [http://localhost:8080/seed.php](http://localhost:8080/seed.php).
+Navigate to the directory where you cloned the application. Start the application using `docker compose up -d` and stop it with `docker compose down`. 
 
-If needed, you can reset the database at any time by visiting [http://localhost:8080/reset.php](http://localhost:8080/reset.php). After resetting, you will need to re-seed the database to restore sample data.
+Once the containers are running, the application will be available at: [http://localhost:8080/](http://localhost:8080/)
 
-The prerequisites for running this project are Docker and Docker Compose.
+The database and required tables are automatically created when the containers start. 
+
+To populate the database with sample data, visit [http://localhost:8080/seed.php](http://localhost:8080/seed.php) or click the seed database link on the homepage of the application.
+
+If needed, you can reset the database at any time by visiting [http://localhost:8080/reset.php](http://localhost:8080/reset.php). 
+
+This may be necessary if you inject malicious code into the database using one of the included exploits. After resetting, you will need to reseed the database to restore the sample data.
